@@ -15,10 +15,10 @@ API_ID = int(os.environ.get("API_ID", "21816206"))
 API_HASH = os.environ.get("API_HASH", "0a82243f31819a62df76947196fdaa0a")
 
 #Your db channel Id
-CHANNEL_ID = int(os.environ.get("CHANNEL_ID", "-1002213113260"))
+CHANNEL_ID = int(os.environ.get("CHANNEL_ID", "-1001670423064"))
 
 #OWNER ID
-OWNER_ID = int(os.environ.get("OWNER_ID", "7645440087"))
+OWNER_ID = int(os.environ.get("OWNER_ID", "7813592711"))
 
 #Port
 PORT = os.environ.get("PORT", "6548")
@@ -30,7 +30,7 @@ DB_NAME = os.environ.get("DATABASE_NAME", "corning")
 
 
 IS_VERIFY = os.environ.get("IS_VERIFY", "True")
-TUT_VID = os.environ.get("TUT_VID", "https://t.me/team_g_shit")
+TUT_VID = os.environ.get("TUT_VID", "https://t.me/team_g_shitt")
 
 
 
@@ -45,7 +45,7 @@ QR_PIC = os.environ.get("QR_PIC", "https://t.me/filtered_team/6")
 
 
 #set your Custom Caption here, Keep None for Disable Custom Caption
-CUSTOM_CAPTION = os.environ.get("CUSTOM_CAPTION", "<b>@DD_FREE_DISHH</b>")
+CUSTOM_CAPTION = os.environ.get("CUSTOM_CAPTION", "<b>@DD_FREE_DISS</b>")
 
 #Collection of pics for Bot // #Optional but atleast one pic link should be replaced if you don't want predefined links
 PICS = (os.environ.get("PICS", "https://envs.sh/4Iq.jpg https://envs.sh/4IW.jpg https://envs.sh/4IB.jpg https://envs.sh/4In.jpg")).split() #Required
@@ -62,7 +62,7 @@ PREMIUM_BUTTON2 = reply_markup=InlineKeyboardMarkup(
         [[InlineKeyboardButton("Remove Ads In One Click", callback_data="buy_prem")]]
 ) 
 
-OWNER_TAG = os.environ.get("OWNER_TAG", "Provider_og")
+OWNER_TAG = os.environ.get("OWNER_TAG", "Provider_pvt")
 
 #UPI ID
 UPI_ID = os.environ.get("UPI_ID", "PROVIDERJI@AXL")
@@ -125,3 +125,4 @@ logging.getLogger("pyrogram").setLevel(logging.WARNING)
 
 def LOGGER(name: str) -> logging.Logger:
     return logging.getLogger(name)
+
