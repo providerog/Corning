@@ -6,7 +6,7 @@ from dotenv import load_dotenv
 from pyrogram.types import InlineKeyboardMarkup, InlineKeyboardButton
 
 
-TG_BOT_TOKEN = os.environ.get("TG_BOT_TOKEN", "8171217557:AAGtk8bduPCyRn7TTKzTmS1AeMz4BC5ZscQ")
+TG_BOT_TOKEN = os.environ.get("TG_BOT_TOKEN", "")
 
 #Your API ID from my.telegram.org
 API_ID = int(os.environ.get("API_ID", "21816206"))
